@@ -1,0 +1,2 @@
+# Using-Machine-Learning-to-analyse-ovary-for-Effective-Polycystic-Ovarian-Syndrome
+To ensure the solution addressed genuine clinical needs, I conducted extensive user research and requirement gathering sessions with gynecologists, endocrinologists, and healthcare practitioners. These discussions were instrumental in understanding the pain points in the existing diagnostic process, such as limited accessibility.
